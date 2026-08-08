@@ -2,11 +2,10 @@
 A responsive landing page recreated from the provided Figma design using Next.js, React, TypeScript, and Tailwind CSS.
 
 2 Tech Stack
-- Next.js 16
+- Next.js
 - React
 - TypeScript
 - Tailwind CSS
-- Next.js App Router
 
 3 Features
 - Pixel-accurate implementation of the provided Figma design
