@@ -17,17 +17,15 @@ A responsive landing page recreated from the provided Figma design using Next.js
 - Responsive layout and navigation
 - Server-rendered/static Next.js architecture
 
-4 Project Structure :- src/app/components/data/images/svgs/types/
+4 Install dependencies : npm install
 
-5 Install dependencies : npm install
+5 Run the development server : npm run dev
 
-6 Run the development server : npm run dev
+6 To create a production build: npm run build
 
-7 To create a production build: npm run build
-
-8 Code Quality
+7 Code Quality
   Run ESLint with: npm run lint
   
-9 Assignment : This project was developed as part of the Simplilearn SDE-1 assessment to recreate the provided Figma landing page as a                   modern,responsive Next.js application.
+8 Assignment : This project was developed as part of the Simplilearn SDE-1 assessment to recreate the provided Figma landing page as a                   modern,responsive Next.js application.
 
-10 Repository : GitHub: https://github.com/MALATHEEF/simplilearn-sde1-landing-page
+9 Repository : GitHub: https://github.com/MALATHEEF/simplilearn-sde1-landing-page
