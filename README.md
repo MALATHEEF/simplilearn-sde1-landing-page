@@ -17,14 +17,7 @@ A responsive landing page recreated from the provided Figma design using Next.js
 - Responsive layout and navigation
 - Server-rendered/static Next.js architecture
 
-4 Project Structure
-src/
-├── app/
-├── components/
-├── data/
-├── images/
-├── svgs/
-└── types/
+4 Project Structure :- src/app/components/data/images/svgs/types/
 
 5 Install dependencies : npm install
 
