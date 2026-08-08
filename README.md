@@ -25,10 +25,16 @@ src/
 ├── images/
 ├── svgs/
 └── types/
+
 5 Install dependencies : npm install
+
 6 Run the development server : npm run dev
+
 7 To create a production build: npm run build
+
 8 Code Quality
   Run ESLint with: npm run lint
+  
 9 Assignment : This project was developed as part of the Simplilearn SDE-1 assessment to recreate the provided Figma landing page as a                   modern,responsive Next.js application.
+
 10 Repository : GitHub: https://github.com/MALATHEEF/simplilearn-sde1-landing-page
